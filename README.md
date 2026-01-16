@@ -2,7 +2,7 @@
 
 ## 👩‍💻 About Me
 
-I am a **Software Engineering student at FIT**, a tech enthusiast from a family of programmers, and someone who has been "stuck" behind a computer screen since childhood. I love figuring out how things work and building apps that actually solve real problems.
+I am a **Web Engineering student at FIT**, a tech enthusiast from a family of programmers, and someone who has been "stuck" behind a computer screen since childhood. I love figuring out how things work and building apps that actually solve real problems.
 
 - 🎓 Currently studying at **FIT (Faculty of Information Technology)**.
 - 💻 Developing a **React** project for a business client in the US.
